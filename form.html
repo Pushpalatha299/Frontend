@@ -1,0 +1,42 @@
+html>
+  <head>
+    <meta charset="UTF-8" />
+
+    <title>Document</title>
+    <!--svg->relative path-->
+    <link rel="icon" href="/instgram.svg" />
+    <style>
+      .main {
+        margin-left: 300px;
+        margin-right: 300px;
+        border: 2px solid black;
+        margin-top: 300px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="main">
+      <h3>login form</h3>
+      <form action="/sample.php">
+        <fieldset>
+          <!--border for form-->
+
+          <legend style="border: 2px solid tomato;">fill the form</legend>
+          <!--heading for form-->
+          <label for="un">username:</label><br />
+          <input id="une" name="username" type="text" value="" /><br />
+          <label for="pw">password:</label><br />
+          <input id="pw" name="password" type="password" value="" /><br /><br />
+          <!--radio-->
+          <label>select city</label>
+          <input id="bengalore" type="radio" value="bengalore" name="city" />
+          <label for="bengalore">bengalore</label>
+          <input id="mangalore" type="radio" value="mangalore" name="city" />
+          <label for="mangalore">mangalore</label>
+          <!--submit-->
+          <input type="submit" value="SUMBIT" />
+        </fieldset>
+      </form>
+    </div>
+  </body>
+</html>

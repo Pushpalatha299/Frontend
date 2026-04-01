@@ -1,0 +1,45 @@
+<html>
+  <head>
+    <title>Animation Learning</title>
+    <style>
+      .one {
+        height: 400px;
+        width: 400px;
+        background-color: orange;
+        animation-name: animie;
+        animation-duration: 5s;
+        position: relative;
+      }
+      @keyframes animie {
+        0% {
+          background-color: orchid;
+          left: 0px;
+          top: 0px;
+        }
+        25% {
+          background-color: palegreen;
+          left: 200px;
+          top: 0px;
+        }
+        50% {
+          background-color: lightseagreen;
+          left: 200px;
+          top: 200px;
+        }
+        75% {
+          background-color: mediumvioletred;
+          left: 200px;
+          top: 0px;
+        }
+        100% {
+          background-color: orangered;
+          left: 0px;
+          top: 0px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="one"></div>
+  </body>
+</html>

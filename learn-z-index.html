@@ -1,0 +1,34 @@
+<html>
+  <head>
+    <title>Z index</title>
+    <style>
+      .one {
+        height: 300px;
+        width: 400px;
+        background-color: blueviolet;
+        position: relative;
+        top: 50px;
+        z-index: 1;
+      }
+      .two {
+        height: 300px;
+        width: 400px;
+        background-color: rgb(226, 43, 83);
+        position: relative;
+        z-index: 3;
+      }
+      .three {
+        height: 300px;
+        width: 400px;
+        background-color: rgb(43, 226, 128);
+        position: relative;
+        z-index: 3;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="one"></div>
+    <div class="two"></div>
+    <div class="three"></div>
+  </body>
+</html>
